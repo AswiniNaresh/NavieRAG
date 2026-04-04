@@ -1,0 +1,303 @@
+{
+  "export_date": "2026-04-04T17:56:28.488454",
+  "total_chunks": 1281,
+  "collection_name": "wikipedia_articles_extended",
+  "embedding_dimension": 384,
+  "articles": {
+    "Algorithm": {
+      "url": "https://en.wikipedia.org/wiki/Algorithm",
+      "source_file": "Algorithm.txt",
+      "total_chunks": 16
+    },
+    "Artificial intelligence": {
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+      "source_file": "Artificial_intelligence.txt",
+      "total_chunks": 52
+    },
+    "Artificial neural network": {
+      "url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)",
+      "source_file": "Artificial_neural_network.txt",
+      "total_chunks": 36
+    },
+    "Bayesian network": {
+      "url": "https://en.wikipedia.org/wiki/Bayesian_network",
+      "source_file": "Bayesian_network.txt",
+      "total_chunks": 20
+    },
+    "BERT (language model)": {
+      "url": "https://en.wikipedia.org/wiki/BERT_(language_model)",
+      "source_file": "BERT_language_model.txt",
+      "total_chunks": 10
+    },
+    "Big data": {
+      "url": "https://en.wikipedia.org/wiki/Big_data",
+      "source_file": "Big_data.txt",
+      "total_chunks": 36
+    },
+    "Bioinformatics": {
+      "url": "https://en.wikipedia.org/wiki/Bioinformatics",
+      "source_file": "Bioinformatics.txt",
+      "total_chunks": 22
+    },
+    "Biology": {
+      "url": "https://en.wikipedia.org/wiki/Geology",
+      "source_file": "Biology.txt",
+      "total_chunks": 26
+    },
+    "Claude Shannon": {
+      "url": "https://en.wikipedia.org/wiki/Claude_Shannon",
+      "source_file": "Claude_Shannon.txt",
+      "total_chunks": 21
+    },
+    "Cluster analysis": {
+      "url": "https://en.wikipedia.org/wiki/Cluster_analysis",
+      "source_file": "Cluster_analysis.txt",
+      "total_chunks": 30
+    },
+    "Cognitive science": {
+      "url": "https://en.wikipedia.org/wiki/Cognitive_science",
+      "source_file": "Cognitive_science.txt",
+      "total_chunks": 23
+    },
+    "Computational biology": {
+      "url": "https://en.wikipedia.org/wiki/Computational_biology",
+      "source_file": "Computational_biology.txt",
+      "total_chunks": 14
+    },
+    "Computer science": {
+      "url": "https://en.wikipedia.org/wiki/Computer_science",
+      "source_file": "Computer_science.txt",
+      "total_chunks": 18
+    },
+    "Control theory": {
+      "url": "https://en.wikipedia.org/wiki/Control_theory",
+      "source_file": "Control_theory.txt",
+      "total_chunks": 21
+    },
+    "Cryptography": {
+      "url": "https://en.wikipedia.org/wiki/Cryptography",
+      "source_file": "Cryptography.txt",
+      "total_chunks": 33
+    },
+    "Cybernetics": {
+      "url": "https://en.wikipedia.org/wiki/Cybernetics",
+      "source_file": "Cybernetics.txt",
+      "total_chunks": 12
+    },
+    "Database management system": {
+      "url": "https://en.wikipedia.org/wiki/Database",
+      "source_file": "Database_management_system.txt",
+      "total_chunks": 36
+    },
+    "Decision tree learning": {
+      "url": "https://en.wikipedia.org/wiki/Decision_tree_learning",
+      "source_file": "Decision_tree_learning.txt",
+      "total_chunks": 21
+    },
+    "Deep learning": {
+      "url": "https://en.wikipedia.org/wiki/Deep_learning",
+      "source_file": "Deep_learning.txt",
+      "total_chunks": 34
+    },
+    "Dimensionality reduction": {
+      "url": "https://en.wikipedia.org/wiki/Dimensionality_reduction",
+      "source_file": "Dimensionality_reduction.txt",
+      "total_chunks": 6
+    },
+    "Electrical engineering": {
+      "url": "https://en.wikipedia.org/wiki/Electrical_engineering",
+      "source_file": "Electrical_engineering.txt",
+      "total_chunks": 24
+    },
+    "Engineering": {
+      "url": "https://en.wikipedia.org/wiki/Engineering",
+      "source_file": "Engineering.txt",
+      "total_chunks": 23
+    },
+    "Ensemble learning": {
+      "url": "https://en.wikipedia.org/wiki/Ensemble_learning",
+      "source_file": "Ensemble_learning.txt",
+      "total_chunks": 17
+    },
+    "Evolution": {
+      "url": "https://en.wikipedia.org/wiki/Revolution",
+      "source_file": "Evolution.txt",
+      "total_chunks": 12
+    },
+    "Evolutionary computation": {
+      "url": "https://en.wikipedia.org/wiki/Evolutionary_computation",
+      "source_file": "Evolutionary_computation.txt",
+      "total_chunks": 10
+    },
+    "Expert system": {
+      "url": "https://en.wikipedia.org/wiki/Expert_system",
+      "source_file": "Expert_system.txt",
+      "total_chunks": 17
+    },
+    "Feature selection": {
+      "url": "https://en.wikipedia.org/wiki/Feature_selection",
+      "source_file": "Feature_selection.txt",
+      "total_chunks": 18
+    },
+    "Fuzzy logic": {
+      "url": "https://en.wikipedia.org/wiki/Fuzzy_logic",
+      "source_file": "Fuzzy_logic.txt",
+      "total_chunks": 17
+    },
+    "Generative pre-trained transformer": {
+      "url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer",
+      "source_file": "Generative_pre_trained_transformer.txt",
+      "total_chunks": 12
+    },
+    "History of artificial intelligence": {
+      "url": "https://en.wikipedia.org/wiki/History_of_artificial_intelligence",
+      "source_file": "History_of_artificial_intelligence.txt",
+      "total_chunks": 58
+    },
+    "Human\u2013computer interaction": {
+      "url": "https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction",
+      "source_file": "Humancomputer_interaction.txt",
+      "total_chunks": 16
+    },
+    "Information theory": {
+      "url": "https://en.wikipedia.org/wiki/Information_theory",
+      "source_file": "Information_theory.txt",
+      "total_chunks": 24
+    },
+    "John von Neumann": {
+      "url": "https://en.wikipedia.org/wiki/John_von_Neumann",
+      "source_file": "John_von_Neumann.txt",
+      "total_chunks": 62
+    },
+    "Knowledge representation and reasoning": {
+      "url": "https://en.wikipedia.org/wiki/Knowledge_representation_and_reasoning",
+      "source_file": "Knowledge_representation_and_reasoning.txt",
+      "total_chunks": 18
+    },
+    "Linear algebra": {
+      "url": "https://en.wikipedia.org/wiki/Linear_algebra",
+      "source_file": "Linear_algebra.txt",
+      "total_chunks": 30
+    },
+    "Mathematical optimization": {
+      "url": "https://en.wikipedia.org/wiki/Mathematical_optimization",
+      "source_file": "Mathematical_optimization.txt",
+      "total_chunks": 21
+    },
+    "Mathematics": {
+      "url": "https://en.wikipedia.org/wiki/Mathematics",
+      "source_file": "Mathematics.txt",
+      "total_chunks": 33
+    },
+    "Natural language processing": {
+      "url": "https://en.wikipedia.org/wiki/Natural_language_processing",
+      "source_file": "Natural_language_processing.txt",
+      "total_chunks": 19
+    },
+    "Neuroscience": {
+      "url": "https://en.wikipedia.org/wiki/Neuroscience",
+      "source_file": "Neuroscience.txt",
+      "total_chunks": 16
+    },
+    "Node (computer science)": {
+      "url": "https://en.wikipedia.org/wiki/Node_(computer_science)",
+      "source_file": "Node_computer_science.txt",
+      "total_chunks": 4
+    },
+    "Operating system": {
+      "url": "https://en.wikipedia.org/wiki/Operating_system",
+      "source_file": "Operating_system.txt",
+      "total_chunks": 24
+    },
+    "Optimization (mathematics)": {
+      "url": "https://en.wikipedia.org/wiki/Mathematical_optimization",
+      "source_file": "Optimization_mathematics.txt",
+      "total_chunks": 21
+    },
+    "Overfitting": {
+      "url": "https://en.wikipedia.org/wiki/Overfitting",
+      "source_file": "Overfitting.txt",
+      "total_chunks": 10
+    },
+    "Pattern recognition": {
+      "url": "https://en.wikipedia.org/wiki/Pattern_recognition",
+      "source_file": "Pattern_recognition.txt",
+      "total_chunks": 16
+    },
+    "Physical examination": {
+      "url": "https://en.wikipedia.org/wiki/Physical_examination",
+      "source_file": "Physical_examination.txt",
+      "total_chunks": 9
+    },
+    "Portfolio (finance)": {
+      "url": "https://en.wikipedia.org/wiki/Portfolio_(finance)",
+      "source_file": "Portfolio_finance.txt",
+      "total_chunks": 3
+    },
+    "Psychology": {
+      "url": "https://en.wikipedia.org/wiki/Psychology",
+      "source_file": "Psychology.txt",
+      "total_chunks": 63
+    },
+    "Quantitative analysis (finance)": {
+      "url": "https://en.wikipedia.org/wiki/Quantitative_analysis_(finance)",
+      "source_file": "Quantitative_analysis_finance.txt",
+      "total_chunks": 14
+    },
+    "Reinforcement learning": {
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+      "source_file": "Reinforcement_learning.txt",
+      "total_chunks": 24
+    },
+    "Rise: The Vieneo Province": {
+      "url": "https://en.wikipedia.org/wiki/Rise:_The_Vieneo_Province",
+      "source_file": "Rise_The_Vieneo_Province.txt",
+      "total_chunks": 2
+    },
+    "Robotics": {
+      "url": "https://en.wikipedia.org/wiki/Robotics",
+      "source_file": "Robotics.txt",
+      "total_chunks": 21
+    },
+    "Signal processing": {
+      "url": "https://en.wikipedia.org/wiki/Signal_processing",
+      "source_file": "Signal_processing.txt",
+      "total_chunks": 6
+    },
+    "Software engineering": {
+      "url": "https://en.wikipedia.org/wiki/Software_engineering",
+      "source_file": "Software_engineering.txt",
+      "total_chunks": 16
+    },
+    "Statistics": {
+      "url": "https://en.wikipedia.org/wiki/Statistics",
+      "source_file": "Statistics.txt",
+      "total_chunks": 28
+    },
+    "Support vector machine": {
+      "url": "https://en.wikipedia.org/wiki/Support_vector_machine",
+      "source_file": "Support_vector_machine.txt",
+      "total_chunks": 29
+    },
+    "Transfer learning": {
+      "url": "https://en.wikipedia.org/wiki/Transfer_learning",
+      "source_file": "Transfer_learning.txt",
+      "total_chunks": 4
+    },
+    "Transformer (machine learning model)": {
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+      "source_file": "Transformer_machine_learning_model.txt",
+      "total_chunks": 40
+    },
+    "Tree (data structure)": {
+      "url": "https://en.wikipedia.org/wiki/Tree_(abstract_data_type)",
+      "source_file": "Tree_data_structure.txt",
+      "total_chunks": 8
+    },
+    "Yann LeCun": {
+      "url": "https://en.wikipedia.org/wiki/Yann_LeCun",
+      "source_file": "Yann_LeCun.txt",
+      "total_chunks": 5
+    }
+  }
+}
